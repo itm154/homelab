@@ -1,0 +1,10 @@
+services:
+  drawdb:
+    image: ghcr.io/drawdb-io/drawdb:latest
+    container_name: drawdb
+    networks:
+      - proxy_net
+    restart: unless-stopped
+networks:
+  proxy_net:
+    external: true

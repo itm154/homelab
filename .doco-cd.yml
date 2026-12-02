@@ -71,3 +71,7 @@ compose_files: [compose.yaml]
 name: transmute
 working_dir: app/transmute
 compose-files: [compose.yaml]
+---
+name: drawdb
+working_dir: app/drawdb
+compose-files: [compose.yaml]
